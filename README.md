@@ -8,7 +8,7 @@ This is a minimal Rust binary crate. It has no external dependencies yet.
 
 Check the project:
 
-```sh
+```shh
 cargo check
 ```
 
